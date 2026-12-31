@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HAMZA CAMERA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="panel">
+    <h1>📷 HAMZA CAMERA</h1>
+    <p>مشاركة الكاميرا التجريبية</p>
+
+    <div class="notice">
+      سيتم مشاركة بث الكاميرا مع الجهاز الذي تختاره.
+      لا تبدأ المشاركة إلا إذا كنت موافقاً.
+    </div>
+
+    <video id="localVideo" autoplay muted playsinline></video>
+
+    <button id="startBtn">تشغيل الكاميرا</button>
+
+    <h3>رمز الاتصال</h3>
+    <textarea id="offerBox" readonly></textarea>
+    <button id="copyOfferBtn">نسخ الرمز</button>
+
+    <h3>رمز رد الجهاز الثاني</h3>
+    <textarea id="answerBox"></textarea>
+    <button id="applyAnswerBtn">ربط الجهازين</button>
+
+    <button id="stopBtn" class="danger">إيقاف الكاميرا</button>
+    <p id="status">غير متصل</p>
+  </main>
+
+  <script src="camera.js"></script>
+</body>
+</html>
