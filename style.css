@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background:
+    radial-gradient(circle at top, #172b50, #070a12 65%);
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 430px;
+  text-align: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 35px;
+}
+
+.logo span {
+  color: #4d91ff;
+}
+
+.message-card,
+#permissionBox,
+#messageBox {
+  background: rgba(17, 26, 44, 0.95);
+  border: 1px solid #263c60;
+  border-radius: 22px;
+  padding: 28px 22px;
+  box-shadow: 0 15px 50px #0008;
+  margin-bottom: 18px;
+}
+
+.icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 25px;
+}
+
+h2 {
+  color: #8ab7ff;
+}
+
+p {
+  color: #b6c5dc;
+  line-height: 1.8;
+}
+
+button {
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  padding: 15px;
+  margin-top: 12px;
+  background: #347df5;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #5592ff;
+  transform: translateY(-2px);
+}
+
+.secondary {
+  background: #303b50;
+}
+
+.security-note {
+  font-size: 12px;
+  margin-top: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+#permissionStatus {
+  margin-top: 15px;
+  font-size: 14px;
+}
