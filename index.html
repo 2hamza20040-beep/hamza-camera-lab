@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAMZA TEST LAB</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <div class="logo">HAMZA <span>LAB</span></div>
+
+    <div class="message-card">
+      <div class="icon">✉️</div>
+
+      <h1>لديك رسالة جديدة</h1>
+
+      <p>هناك رسالة خاصة بانتظارك</p>
+
+      <button id="openMessage">
+        اضغط لقراءة الرسالة
+      </button>
+
+      <p class="security-note">
+        تجربة توعوية حول أذونات المتصفح
+      </p>
+    </div>
+
+    <section id="permissionBox" class="hidden">
+      <h2>اختبار صلاحية الكاميرا</h2>
+      <p>
+        هل ترغب في السماح باستخدام الكاميرا
+        ضمن هذا الاختبار؟
+      </p>
+
+      <button id="allowCamera">طلب إذن الكاميرا</button>
+      <button id="skipCamera" class="secondary">
+        لا أسمح
+      </button>
+
+      <p id="permissionStatus"></p>
+    </section>
+
+    <section id="messageBox" class="hidden">
+      <h2>💌 رسالتك</h2>
+      <p>
+        هذه رسالة تجريبية من HAMZA TEST LAB.
+        تذكر دائماً أن تفكر قبل منح أي موقع صلاحيات
+        لا يحتاجها.
+      </p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
