@@ -223,4 +223,3 @@ if __name__ == '__main__':
         if n % 30 == 0: print(f'{n}/{FRAMES}')
     ff.stdin.close(); ff.wait()
     print('done: bouquet_bloom.mp4')
-    
